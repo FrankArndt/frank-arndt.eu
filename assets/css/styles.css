@@ -186,3 +186,4 @@ html,body{overflow-x:hidden}
 footer :focus-visible,.menu-panel :focus-visible{outline-color:#c9a28c}
 .legal-copy .legal-date{font-size:14px;color:#646464;margin-bottom:42px}
 .legal-copy h2~p{margin-top:10px}
+.about img{height:auto}

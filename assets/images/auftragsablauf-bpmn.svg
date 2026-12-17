@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="621" viewBox="0 0 444 621"
+     role="img" aria-labelledby="process-title process-desc" xml:lang="de">
+  <title id="process-title">Ablauf der Auftragsautomatisierung</title>
+  <desc id="process-desc">Bestellmail und Excel-Anhang einlesen, Druckdateien zuordnen. Offene Zuordnungen klärt die Auftragsannahme in der Anwendung, bei Bedarf mit FTP-Dateisuche. Die Anwendung berechnet die Mengen und bereitet die Druckdaten auf. Die Auftragsannahme sendet den vollständigen Auftrag ab. Die Anwendung übermittelt die Auftragsdaten an Warenwirtschaft und Druckproduktion und erstellt eine Checkliste für die Konfektion.</desc>
+  <defs>
+    <marker id="sequence-arrow" viewBox="0 0 8 8" refX="8" refY="4"
+            markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 4 0 8Z" fill="#42484e"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#42484e" stroke-width="1.5" marker-end="url(#sequence-arrow)">
+    <path d="M109 33V52"/>
+    <path d="M109 100V119"/>
+    <path d="M109 161V195"/>
+    <path d="M129 215H327V243"/>
+    <path d="M109 235V323"/>
+    <path d="M327 317V343H129"/>
+    <path d="M109 363V382"/>
+    <path d="M109 430V449"/>
+    <path d="M109 498V517"/>
+    <path d="M109 567V586"/>
+  </g>
+
+  <g fill="#fff" stroke="#42484e" stroke-width="1.5">
+    <circle cx="109" cy="22" r="11"/>
+    <rect x="10" y="52" width="198" height="48" rx="6"/>
+    <rect x="10" y="119" width="198" height="42" rx="6"/>
+    <path d="M109 195 129 215 109 235 89 215Z"/>
+    <rect x="219" y="243" width="216" height="74" rx="6" fill="#e5ded5"/>
+    <path d="M109 323 129 343 109 363 89 343Z"/>
+    <rect x="10" y="382" width="198" height="48" rx="6"/>
+    <rect x="10" y="449" width="198" height="49" rx="6" fill="#e5ded5"/>
+    <rect x="10" y="517" width="198" height="50" rx="6"/>
+    <circle cx="109" cy="597" r="11" stroke-width="3"/>
+  </g>
+  <path d="m103 209 12 12m0-12-12 12m0 116 12 12m0-12-12 12"
+        fill="none" stroke="#42484e" stroke-width="2"/>
+
+  <g fill="#292e32" font-family="Arial, Helvetica, sans-serif" font-size="17">
+    <text x="132" y="28">Bestellmail eingegangen</text>
+    <g text-anchor="middle">
+      <text x="109" y="72">Bestellmail und<tspan x="109" dy="20">Excel-Anhang einlesen</tspan></text>
+      <text x="109" y="146">Druckdateien zuordnen</text>
+      <text x="327" y="265">Offene Zuordnung klären</text>
+      <text x="109" y="402">Mengen und Druckdaten<tspan x="109" dy="19">aufbereiten</tspan></text>
+      <text x="109" y="469">Auftrag absenden</text>
+      <text x="109" y="538">Auftrag übermitteln<tspan x="109" dy="20">und Checkliste erstellen</tspan></text>
+    </g>
+    <text x="147" y="180" font-weight="700">Druckdateien eindeutig<tspan x="147" dy="20">zugeordnet?</tspan></text>
+    <text x="132" y="593">An Warenwirtschaft und<tspan x="132" dy="19">Druckproduktion übergeben</tspan></text>
+  </g>
+  <g fill="#42484e" font-family="Arial, Helvetica, sans-serif" font-size="15">
+    <text x="150" y="235" font-weight="700">Nein</text>
+    <text x="120" y="261" font-weight="700">Ja</text>
+    <text x="327" y="288" text-anchor="middle">Auftragsannahme</text>
+    <text x="327" y="305" text-anchor="middle">bei Bedarf mit FTP-Suche</text>
+    <text x="109" y="487" text-anchor="middle">Auftragsannahme</text>
+  </g>
+</svg>
